@@ -1,0 +1,21 @@
+{
+  "name": "wurfklub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "mqtt": "5.10.3",
+    "lucide-react": "0.468.0",
+    "@fontsource-variable/nunito": "5.2.5",
+    "@fontsource-variable/fredoka": "5.2.5"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  }
+}
